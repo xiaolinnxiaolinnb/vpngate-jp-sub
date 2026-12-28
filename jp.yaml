@@ -18,9 +18,9 @@ dns:
     - 223.5.5.5
 
 proxies:
-  - name: "JP-01-pubvpn-119-4259"
+  - name: "JP-01-pubvpn-160-1a33"
     type: openvpn
-    server: 219.100.37.113
+    server: 219.100.37.124
     port: 443
     proto: tcp
     udp: false
@@ -109,9 +109,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-02-pubvpn-155-9455"
+  - name: "JP-02-pubvpn-185-d55d"
     type: openvpn
-    server: 219.100.37.110
+    server: 219.100.37.193
     port: 443
     proto: tcp
     udp: false
@@ -200,9 +200,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-03-pubvpn-43-7f0b"
+  - name: "JP-03-pubvpn-71-d25e"
     type: openvpn
-    server: 219.100.37.7
+    server: 219.100.37.25
     port: 443
     proto: tcp
     udp: false
@@ -291,9 +291,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-04-pubvpn-257-e7b9"
+  - name: "JP-04-pubvpn-133-b04e"
     type: openvpn
-    server: 219.100.37.208
+    server: 219.100.37.91
     port: 443
     proto: tcp
     udp: false
@@ -382,9 +382,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-05-pubvpn-132-bc04"
+  - name: "JP-05-pubvpn-182-dec0"
     type: openvpn
-    server: 219.100.37.115
+    server: 219.100.37.177
     port: 443
     proto: tcp
     udp: false
@@ -473,9 +473,9 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-06-pubvpn-114-fdd5"
+  - name: "JP-06-pubvpn-198-6fb9"
     type: openvpn
-    server: 219.100.37.60
+    server: 219.100.37.178
     port: 443
     proto: tcp
     udp: false
@@ -564,10 +564,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-07-vpn501671840-939a"
+  - name: "JP-07-vpn104717671-d227"
     type: openvpn
-    server: 119.83.242.105
-    port: 1285
+    server: 36.13.6.150
+    port: 1419
     proto: tcp
     udp: false
     username: "vpn"
@@ -655,10 +655,10 @@ proxies:
       wmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA
       M7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==
       -----END RSA PRIVATE KEY-----
-  - name: "JP-08-vpn630461743-6c12"
+  - name: "JP-08-vpn734459936-a13a"
     type: openvpn
-    server: 223.133.135.144
-    port: 1378
+    server: 119.240.8.178
+    port: 1533
     proto: tcp
     udp: false
     username: "vpn"
@@ -756,26 +756,26 @@ proxy-groups:
     tolerance: 80
     lazy: false
     proxies:
-      - "JP-01-pubvpn-119-4259"
-      - "JP-02-pubvpn-155-9455"
-      - "JP-03-pubvpn-43-7f0b"
-      - "JP-04-pubvpn-257-e7b9"
-      - "JP-05-pubvpn-132-bc04"
-      - "JP-06-pubvpn-114-fdd5"
-      - "JP-07-vpn501671840-939a"
-      - "JP-08-vpn630461743-6c12"
+      - "JP-01-pubvpn-160-1a33"
+      - "JP-02-pubvpn-185-d55d"
+      - "JP-03-pubvpn-71-d25e"
+      - "JP-04-pubvpn-133-b04e"
+      - "JP-05-pubvpn-182-dec0"
+      - "JP-06-pubvpn-198-6fb9"
+      - "JP-07-vpn104717671-d227"
+      - "JP-08-vpn734459936-a13a"
   - name: "节点选择"
     type: select
     proxies:
       - "自动切换"
-      - "JP-01-pubvpn-119-4259"
-      - "JP-02-pubvpn-155-9455"
-      - "JP-03-pubvpn-43-7f0b"
-      - "JP-04-pubvpn-257-e7b9"
-      - "JP-05-pubvpn-132-bc04"
-      - "JP-06-pubvpn-114-fdd5"
-      - "JP-07-vpn501671840-939a"
-      - "JP-08-vpn630461743-6c12"
+      - "JP-01-pubvpn-160-1a33"
+      - "JP-02-pubvpn-185-d55d"
+      - "JP-03-pubvpn-71-d25e"
+      - "JP-04-pubvpn-133-b04e"
+      - "JP-05-pubvpn-182-dec0"
+      - "JP-06-pubvpn-198-6fb9"
+      - "JP-07-vpn104717671-d227"
+      - "JP-08-vpn734459936-a13a"
 
 rules:
   - MATCH,节点选择
